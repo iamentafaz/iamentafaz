@@ -7,7 +7,6 @@
 
 <p align="left"> <a href="https://twitter.com/iamentafaz" target="blank"><img src="https://img.shields.io/twitter/follow/iamentafaz?logo=twitter&style=for-the-badge" alt="iamentafaz" /></a> </p>
 
-- 🔭 I’m currently working on [Highlevel](https://www.gohighlevel.com/main-page)
 
 - 🌱 I’m currently learning **NestJS and Vue**
 
